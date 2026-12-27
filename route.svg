@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" role="img" aria-labelledby="t d">
+<title id="t">My route so far</title>
+<desc id="d">A tracked robot with an arm drives along a road. Stops: 2024 Luxembourg, computer science. 2025 AI code detection, research assistant. Spring 2026 Hong Kong, LoRa rover network. Now, spiking networks and robot mapping.</desc>
+<style>
+.road{fill:none;stroke:#59636e;stroke-width:3.5}
+.stop{fill:#a3195b}
+text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;text-anchor:middle}
+.y{font-size:16px;fill:#59636e}.h{font-size:20px;font-weight:700;fill:#1f2328}.s{font-size:16px;fill:#1f2328}
+.track{fill:#23272f}.tread{stroke:#6f7887;stroke-width:10;stroke-dasharray:2 4;fill:none}
+.hull{fill:#dfe3e9;stroke:#23272f;stroke-width:1.5;stroke-linejoin:round}.vent{stroke:#8b94a3;stroke-width:1.5;stroke-linecap:round}
+.dark{fill:#23272f}.lens{fill:#7fd0ff}.joint{fill:#4a515d}.arm{fill:#f09a1a;stroke:#7a4300}.pin{fill:#dfe3e9}
+.grip{fill:none;stroke:#23272f;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-color-scheme:dark){.road{stroke:#9198a1}.stop{fill:#f27bae}.y{fill:#9198a1}.h,.s{fill:#f0f6fc}.track{fill:#0b0d11;stroke:#7d8696}.hull{fill:#c3cad5}.grip{stroke:#c3cad5}}
+</style>
+<g transform="translate(0 10)">
+<path class="road" d="M105 190C213.5 190 213.5 115 322 115C430 115 430 190 538 190C646.5 190 646.5 115 755 115"/>
+<g class="stop"><circle cx="105" cy="190" r="8"/><circle cx="322" cy="115" r="8"/><circle cx="538" cy="190" r="8"/><circle cx="755" cy="115" r="8"/></g>
+<text class="y" x="105" y="244">2024</text><text class="h" x="105" y="268">Luxembourg</text><text class="s" x="105" y="290">computer science</text>
+<text class="y" x="322" y="16">2025</text><text class="h" x="322" y="40">AI code detection</text><text class="s" x="322" y="62">research assistant</text>
+<text class="y" x="538" y="244">spring 2026</text><text class="h" x="538" y="268">Hong Kong</text><text class="s" x="538" y="290">LoRa rover network</text>
+<text class="y" x="755" y="6">now</text><text class="h" x="755" y="30">Spiking networks</text><text class="s" x="755" y="52">and robot mapping</text>
+<g transform="translate(755 115)"><g>
+<animateMotion dur="7s" fill="freeze" rotate="auto" calcMode="spline" keyTimes="0;1" keyPoints="0;1" keySplines=".35 0 .4 1" path="M-650 75C-541.5 75 -541.5 0 -433 0C-325 0 -325 75 -217 75C-108.5 75 -108.5 0 0 0"/>
+<g transform="scale(1.05)">
+<g class="track"><rect x="-32" y="-24" width="64" height="13" rx="5"/><rect x="-32" y="11" width="64" height="13" rx="5"/></g>
+<path class="tread" d="M-29-17.5H29M-29 17.5H29"><animate attributeName="stroke-dashoffset" from="540" to="0" dur="7s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".35 0 .4 1"/></path>
+<path class="hull" d="M-28-12H20L28-6V6L20 12H-28Z"/><path class="vent" d="M-24-6V6M-20-6V6M-16-6V6"/>
+<circle class="dark" cx="20" r="4"/><circle class="lens" cx="20" r="1.5"/><circle class="joint" cx="-4" r="9.5"/>
+<g transform="translate(-4 0)"><g transform="rotate(-95)">
+<animateTransform attributeName="transform" type="rotate" values="25;25;-95" keyTimes="0;0.88;1" dur="8s" begin="0s" calcMode="spline" keySplines=".4 0 .4 1;.4 0 .4 1" fill="freeze"/><animateTransform attributeName="transform" type="rotate" values="-95;-122;-84;-95;-95" keyTimes="0;0.15;0.3;0.42;1" dur="9s" begin="9s" calcMode="spline" keySplines=".4 0 .4 1;.4 0 .4 1;.4 0 .4 1;.4 0 .4 1" repeatCount="indefinite"/>
+<rect class="arm" x="-4" y="-4" width="30" height="8" rx="4"/>
+<g transform="translate(24 0)"><g transform="rotate(15)">
+<animateTransform attributeName="transform" type="rotate" values="-50;-50;15" keyTimes="0;0.88;1" dur="8s" begin="0s" calcMode="spline" keySplines=".4 0 .4 1;.4 0 .4 1" fill="freeze"/><animateTransform attributeName="transform" type="rotate" values="15;48;0;15;15" keyTimes="0;0.15;0.3;0.42;1" dur="9s" begin="9s" calcMode="spline" keySplines=".4 0 .4 1;.4 0 .4 1;.4 0 .4 1;.4 0 .4 1" repeatCount="indefinite"/>
+<rect class="arm" x="-3" y="-3" width="20" height="6" rx="3"/>
+<g class="grip"><path d="M16-1 20-5 27-3.5"/><path d="M16 1 20 5 27 3.5"/></g>
+<circle class="joint" cx="16" r="2.8"/><circle class="joint" r="4.4"/></g></g>
+<circle class="pin" r="3"/></g></g>
+</g></g></g>
+</g>
+</svg>

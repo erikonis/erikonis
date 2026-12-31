@@ -14,16 +14,16 @@ Computer science at the University of Luxembourg. I build systems from the radio
 
 | Project | Technical core | Result |
 | :-- | :-- | :-- |
-| **[LoRa mesh for a rover](https://github.com/erikonis/LoRA-Rover-Control-System)** <br> CircuitPython, JavaScript | Own routing protocol over LoRa, Bluetooth gateway, and a simulator that runs the unchanged firmware. Dashboard and radio driver by Enzo Curci | Confirming each hop raised the delivery from 70 % to 99 % with ten simulated nodes. [Drive the rover in the browser](https://erikonis.github.io/LoRA-Rover-Control-System/dashboard/#demo) |
-| **[AI code detection](https://github.com/erikonis/CNN_ai_code_detector_project_Large)** <br> PyTorch | Java files as images, without loss of a byte. Dataset of human code and code of four language models | 97.7 % accuracy on raw files. On code from other sources it falls to between 62 and 90 %. [Classify a file in the browser](https://erikonis.github.io/projects/ai-code-detection/#image-encoding) |
+| **[LoRa mesh for a rover](https://github.com/erikonis/LoRA-Rover-Control-System)** <br> CircuitPython, JavaScript | Own routing protocol over LoRa, Bluetooth gateway, and a simulator that runs the unchanged firmware. Dashboard and radio driver by Enzo Curci | Confirming each hop raised the delivery from 70 % to 99 % with ten simulated nodes. [Drive the rover in the browser](https://ekadisa.com/LoRA-Rover-Control-System/dashboard/#demo) |
+| **[AI code detection](https://github.com/erikonis/CNN_ai_code_detector_project_Large)** <br> PyTorch | Java files as images, without loss of a byte. Dataset of human code and code of four language models | 97.7 % accuracy on raw files. On code from other sources it falls to between 62 and 90 %. [Classify a file in the browser](https://ekadisa.com/projects/ai-code-detection/#image-encoding) |
 | **[Gold price forecast](https://github.com/erikonis/Bi_LSTM_CNN_GLD_predictor)** <br> PyTorch, JavaFX | CNN with Bi-LSTM on prices, indicators and news. Follow-up with 70 repeated trainings | The network does not beat the forecast "no change". The follow-up shows how much of a year's profit is chance |
-| **[The Lost Lantern](https://github.com/erikonis/RPG-2D-game-java)** <br> Java, no engine, no libraries | Rules separated from drawing, fixed time step, path search, saved games, automated tests | A complete game with seven maps, a quest and a final opponent. [Play it in the browser](https://erikonis.github.io/play/lost-lantern/) |
+| **[The Lost Lantern](https://github.com/erikonis/RPG-2D-game-java)** <br> Java, no engine, no libraries | Rules separated from drawing, fixed time step, path search, saved games, automated tests | A complete game with seven maps, a quest and a final opponent. [Play it in the browser](https://ekadisa.com/play/lost-lantern/) |
 | **[VibeShield](https://vibeshield.org)** <br> Next.js, FastAPI, PostgreSQL | Security scanner for websites and source code, protected against misuse of its own requests | Online since 2026 |
 
 **Research:** assistant at the University of Luxembourg (AI-generated code), [survey and seminar on spiking neural networks](https://github.com/erikonis/snn-course)
 
 **Tools I use most:** Python, PyTorch, Java, TypeScript, React, Flutter, PostgreSQL, Docker, Linux, ESP32
 
-[Website with all projects](https://erikonis.github.io) · [CV](https://erikonis.github.io/erikas_cv.pdf) · [LinkedIn](https://www.linkedin.com/in/erikas-kadisa/)
+[Website with all projects](https://ekadisa.com) · [CV](https://ekadisa.com/erikas_cv.pdf) · [LinkedIn](https://www.linkedin.com/in/erikas-kadisa/)
 
-<a href="https://erikonis.github.io"><img src="route.svg" width="100%" alt="My route so far: 2024 Luxembourg, computer science. 2025 AI code detection, research assistant. Spring 2026 Hong Kong, LoRa rover network. Now spiking networks and robot mapping."></a>
+<a href="https://ekadisa.com"><img src="route.svg" width="100%" alt="My route so far: 2024 Luxembourg, computer science. 2025 AI code detection, research assistant. Spring 2026 Hong Kong, LoRa rover network. Now spiking networks and robot mapping."></a>
